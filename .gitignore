@@ -1,0 +1,10 @@
+myenv_processing/
+venv/
+env/
+__pycache__/
+data/
+features/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
